@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fall",
+    "durationSec": 8,
+    "basis": "extension",
+    "title": {
+      "tk": "Sygryň ýykylmagy",
+      "en": "Cow falls"
+    },
+    "desc": {
+      "tk": "Sygyr büdräp ýykylýar we gapdalyna ýatyp galýar. Ulgam muny derrew anyklaýar, maldar mala wagtynda kömek edip bilýär.",
+      "en": "A cow stumbles, falls and stays down on her side. The system detects it at once, so the farmer can help in time."
+    }
+  },
+  {
+    "id": "laboredBreathing",
+    "durationSec": 6,
+    "basis": "ruview",
+    "title": {
+      "tk": "Agyr dem alyş",
+      "en": "Labored breathing"
+    },
+    "desc": {
+      "tk": "Atyň dem alşy minutda 22 gezege çenli ýygjamlaşýar, bu bolsa kadadan ýokarydyr. Ulgam muny duýduryş bilen görkezýär we weterinary wagtynda çagyrmaga mümkinçilik berýär.",
+      "en": "A horse’s breathing rises to 22 breaths per minute, above the normal range. The system raises an alert so the vet can be called early."
+    }
+  },
+  {
+    "id": "stillness",
+    "durationSec": 7,
+    "basis": "ruview",
+    "title": {
+      "tk": "Uzak wagtlap gozganmazlyk",
+      "en": "Prolonged stillness"
+    },
+    "desc": {
+      "tk": "Sygyr uzak wagtlap ýerinden gozganmaýar. Bu keseliň irki alamaty bolup biler; ulgam maldara maly wagtynda barlamagy ýatladýar.",
+      "en": "A cow does not move for a long time. This can be an early sign of illness; the system reminds the farmer to check her in time."
+    }
+  },
+  {
+    "id": "escape",
+    "durationSec": 13,
+    "basis": "ruview",
+    "title": {
+      "tk": "Goýnuň gaçmagy",
+      "en": "Sheep escapes"
+    },
+    "desc": {
+      "tk": "Derweze açyk galýar we goýun ýatagyndan çykyp gidýär. Ulgam mal sanynyň azalandygyny derrew duýýar, şonuň üçin mal ýitmeýär.",
+      "en": "The gate stays open and a sheep walks out of the pen. The system notices the missing animal at once, so it is not lost."
+    }
+  },
+  {
+    "id": "wolfNight",
+    "durationSec": 14,
+    "basis": "extension",
+    "title": {
+      "tk": "Gijeki möjek howpy",
+      "en": "Wolf at night"
+    },
+    "desc": {
+      "tk": "Gije möjek toplumyň ýanyna gelýär. Ulgam çyralary ýakýar, derwezeleri gulplaýar we maldara habar berýär.",
+      "en": "At night a wolf comes close to the fence. The system turns on the lights, locks the gates and warns the farmer."
+    }
+  },
+  {
+    "id": "heatStress",
+    "durationSec": 10,
+    "basis": "simulation",
+    "title": {
+      "tk": "Yssy howa",
+      "en": "Heat stress"
+    },
+    "desc": {
+      "tk": "Howanyň gyzgynlygy ýokarlanyp, 38 °C bolýar. Gyzgynlyk we çyglylyk görkezijisi çäkden geçende, ýelpewaçlar we suw pürkgüçleri öz-özünden işläp başlaýar, mallar yssydan horlanmaýar.",
+      "en": "Air temperature rises to 38 °C. When THI crosses the limit, fans and misters start on their own and the animals are spared from heat."
+    }
+  },
+  {
+    "id": "trough",
+    "durationSec": 20,
+    "basis": "simulation",
+    "title": {
+      "tk": "Suw nowasy",
+      "en": "Water trough"
+    },
+    "desc": {
+      "tk": "Sygyrlar suw içýär we nowadaky suw azalýar. Klapan öz-özünden açylýar, nowa täzeden dolýar we sarp edilen suw litr hasabynda ýazylýar.",
+      "en": "Cows drink and the trough level drops. The valve opens on its own, the trough refills and the water used is counted in litres."
+    }
+  },
+  {
+    "id": "calving",
+    "durationSec": 12,
+    "basis": "extension",
+    "title": {
+      "tk": "Guzlamazdan öňki biynjalyklyk",
+      "en": "Pre-calving restlessness"
+    },
+    "desc": {
+      "tk": "Sygyr ýygy-ýygydan ýatýar we turýar: ol ýataklaýar, ýagny guzlajak bolýar. Maldar kömege wagtynda gelip bilýär.",
+      "en": "A cow lies down and stands up again and again. This shows calving is near, so the farmer can come to help in time."
+    }
+  },
+  {
+    "id": "estrus",
+    "durationSec": 6,
+    "basis": "extension",
+    "title": {
+      "tk": "Höwre gelme",
+      "en": "Heat (estrus)"
+    },
+    "desc": {
+      "tk": "Sygryň hereketliligi birden üç esse artýar. Ulgam muny höwre gelmegiň alamaty hökmünde belleýär we tohumlandyrmak üçin amatly wagty görkezýär.",
+      "en": "A cow’s activity suddenly triples. The system marks it as a sign of heat and shows the best time for insemination."
+    }
+  },
+  {
+    "id": "feeding",
+    "durationSec": 18,
+    "basis": "simulation",
+    "title": {
+      "tk": "Ot-iým bermek",
+      "en": "Feeding"
+    },
+    "desc": {
+      "tk": "Ahyr bellenen wagtda öz-özünden dolýar. Sygyrlar ahyryň ýanyna gelýär; iýmitlendiriş tertibi bozulmaýar.",
+      "en": "The feeder fills on schedule by itself. Cows walk to the feed alley; the feeding routine stays on time."
+    }
+  },
+  {
+    "id": "dailyRoutine",
+    "durationSec": 84,
+    "basis": "simulation",
+    "title": {
+      "tk": "Gün tertibi",
+      "en": "Daily routine"
+    },
+    "desc": {
+      "tk": "Irden mallar ýataklardan meýdança çykýar, agşam yzyna gelýär. Ulgam ýataklardaky mallary sanaýar we ählisiniň gelendigini habar berýär.",
+      "en": "In the morning the animals go out to the yards; in the evening they come back. The system counts them in every barn and reports when all are in."
+    }
+  },
+  {
+    "id": "auto",
+    "durationSec": 198,
+    "basis": "simulation",
+    "title": {
+      "tk": "Ähli wakalar",
+      "en": "All scenarios"
+    },
+    "desc": {
+      "tk": "Ähli wakalar yzly-yzyna görkezilýär. Ulgamyň ähli mümkinçiligini bir gezekde görmek bolýar.",
+      "en": "All scenarios play one after another. The whole system can be seen in a single run."
+    }
+  }
+]
